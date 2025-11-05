@@ -1,0 +1,15 @@
+{
+  "best_params": {
+    "C": 10,
+    "solver": "liblinear"
+  },
+  "cross_val_accuracy": 0.9752787713023354,
+  "samples_per_class": {
+    "SQL_ROUTE": 203,
+    "LLM_ANSWER_INTRO": 81,
+    "LLM_ANSWER_IRRELEVANT": 81,
+    "LLM_ANSWER_DATABASE": 121
+  },
+  "model_file": "semantic_classifier.joblib",
+  "confusion_matrix_file": "confusion_matrix.png"
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "text": "Show all customers who placed an order in 2020",
+    "predicted_label": "SQL_ROUTE",
+    "confidence": 0.9897,
+    "class_probabilities": {
+      "LLM_ANSWER_DATABASE": 0.0025327657901762467,
+      "LLM_ANSWER_INTRO": 0.0015448764792442137,
+      "LLM_ANSWER_IRRELEVANT": 0.006218055458238803,
+      "SQL_ROUTE": 0.9897043022723407
+    }
+  },
+  {
+    "text": "Get the total sales amount by region",
+    "predicted_label": "SQL_ROUTE",
+    "confidence": 0.9836,
+    "class_probabilities": {
+      "LLM_ANSWER_DATABASE": 0.007156611533764966,
+      "LLM_ANSWER_INTRO": 0.002010676057241692,
+      "LLM_ANSWER_IRRELEVANT": 0.007270841720022857,
+      "SQL_ROUTE": 0.9835618706889705
+    }
+  },
+  {
+    "text": "Find all employees who joined after 2018",
+    "predicted_label": "SQL_ROUTE",
+    "confidence": 0.9882,
+    "class_probabilities": {
+      "LLM_ANSWER_DATABASE": 0.0016548226123787454,
+      "LLM_ANSWER_INTRO": 0.0018618002231836949,
+      "LLM_ANSWER_IRRELEVANT": 0.00833063171870894,
+      "SQL_ROUTE": 0.9881527454457286
+    }
+  },
+  {
+    "text": "Display all product names with low stock",
+    "predicted_label": "SQL_ROUTE",
+    "confidence": 0.9655,
+    "class_probabilities": {
+      "LLM_ANSWER_DATABASE": 0.0015492295816260022,
+      "LLM_ANSWER_INTRO": 0.0029804508575961997,
+      "LLM_ANSWER_IRRELEVANT": 0.03001209750113469,
+      "SQL_ROUTE": 0.9654582220596432
+    }
+  },
+  {
+    "text": "What is the difference between a table and a view?",
+    "predicted_label": "LLM_ANSWER_INTRO",
+    "confidence": 0.9088,
+    "class_probabilities": {
+      "LLM_ANSWER_DATABASE": 0.07408388963965784,
+      "LLM_ANSWER_INTRO": 0.9088177114488631,
+      "LLM_ANSWER_IRRELEVANT": 0.01680451180570197,
+      "SQL_ROUTE": 0.0002938871057769319
+    }
+  },
+  {
+    "text": "Explain database normalization in simple terms",
+    "predicted_label": "LLM_ANSWER_INTRO",
+    "confidence": 0.9576,
+    "class_probabilities": {
+      "LLM_ANSWER_DATABASE": 0.02023586114819103,
+      "LLM_ANSWER_INTRO": 0.9575908277573929,
+      "LLM_ANSWER_IRRELEVANT": 0.022019740301016052,
+      "SQL_ROUTE": 0.00015357079340025124
+    }
+  },
+  {
+    "text": "Describe what a primary key does",
+    "predicted_label": "LLM_ANSWER_INTRO",
+    "confidence": 0.9204,
+    "class_probabilities": {
+      "LLM_ANSWER_DATABASE": 0.04266263549485344,
+      "LLM_ANSWER_INTRO": 0.920416843442081,
+      "LLM_ANSWER_IRRELEVANT": 0.036766647311206116,
+      "SQL_ROUTE": 0.00015387375185938506
+    }
+  },
+  {
+    "text": "What is a join operation in SQL?",
+    "predicted_label": "LLM_ANSWER_INTRO",
+    "confidence": 0.9471,
+    "class_probabilities": {
+      "LLM_ANSWER_DATABASE": 0.0440182866648883,
+      "LLM_ANSWER_INTRO": 0.9471165775926226,
+      "LLM_ANSWER_IRRELEVANT": 0.007454026776904011,
+      "SQL_ROUTE": 0.0014111089655850877
+    }
+  },
+  {
+    "text": "Write a romantic poem about stars",
+    "predicted_label": "LLM_ANSWER_IRRELEVANT",
+    "confidence": 0.9604,
+    "class_probabilities": {
+      "LLM_ANSWER_DATABASE": 0.0013501954639430014,
+      "LLM_ANSWER_INTRO": 0.017476553239064486,
+      "LLM_ANSWER_IRRELEVANT": 0.9604456279077683,
+      "SQL_ROUTE": 0.020727623389224254
+    }
+  },
+  {
+    "text": "Tell me a funny quote about developers",
+    "predicted_label": "LLM_ANSWER_IRRELEVANT",
+    "confidence": 0.9778,
+    "class_probabilities": {
+      "LLM_ANSWER_DATABASE": 0.004811655242163393,
+      "LLM_ANSWER_INTRO": 0.004977555281945559,
+      "LLM_ANSWER_IRRELEVANT": 0.9778220752425092,
+      "SQL_ROUTE": 0.012388714233381939
+    }
+  },
+  {
+    "text": "Generate a Python list comprehension example",
+    "predicted_label": "LLM_ANSWER_IRRELEVANT",
+    "confidence": 0.845,
+    "class_probabilities": {
+      "LLM_ANSWER_DATABASE": 0.0012621653614637452,
+      "LLM_ANSWER_INTRO": 0.026687233242418756,
+      "LLM_ANSWER_IRRELEVANT": 0.8450165132702641,
+      "SQL_ROUTE": 0.12703408812585332
+    }
+  },
+  {
+    "text": "Suggest dinner ideas for tonight",
+    "predicted_label": "LLM_ANSWER_IRRELEVANT",
+    "confidence": 0.9385,
+    "class_probabilities": {
+      "LLM_ANSWER_DATABASE": 0.007668701113973085,
+      "LLM_ANSWER_INTRO": 0.013198943573032642,
+      "LLM_ANSWER_IRRELEVANT": 0.9385188864429789,
+      "SQL_ROUTE": 0.04061346887001538
+    }
+  }
+]

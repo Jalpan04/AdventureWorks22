@@ -1,0 +1,5 @@
+python-dotenv
+pyodbc
+pandas
+joblib
+scikit-learn

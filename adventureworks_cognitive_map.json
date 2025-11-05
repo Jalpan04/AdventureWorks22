@@ -1,0 +1,5437 @@
+{
+  "dbo": {
+    "AWBuildVersion": {
+      "columns": [
+        {
+          "name": "SystemInformationID",
+          "ordinal": 1,
+          "data_type": "tinyint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Database Version",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 25,
+          "default": null
+        },
+        {
+          "name": "VersionDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 4,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "SystemInformationID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 1
+    },
+    "DatabaseLog": {
+      "columns": [
+        {
+          "name": "DatabaseLogID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "PostTime",
+          "ordinal": 2,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "DatabaseUser",
+          "ordinal": 3,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 128,
+          "default": null
+        },
+        {
+          "name": "Event",
+          "ordinal": 4,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 128,
+          "default": null
+        },
+        {
+          "name": "Schema",
+          "ordinal": 5,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": 128,
+          "default": null
+        },
+        {
+          "name": "Object",
+          "ordinal": 6,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": 128,
+          "default": null
+        },
+        {
+          "name": "TSQL",
+          "ordinal": 7,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": -1,
+          "default": null
+        },
+        {
+          "name": "XmlEvent",
+          "ordinal": 8,
+          "data_type": "xml",
+          "is_nullable": "NO",
+          "max_length": -1,
+          "default": null
+        }
+      ],
+      "primary_key": [
+        "DatabaseLogID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 1596
+    },
+    "ErrorLog": {
+      "columns": [
+        {
+          "name": "ErrorLogID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ErrorTime",
+          "ordinal": 2,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        },
+        {
+          "name": "UserName",
+          "ordinal": 3,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 128,
+          "default": null
+        },
+        {
+          "name": "ErrorNumber",
+          "ordinal": 4,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ErrorSeverity",
+          "ordinal": 5,
+          "data_type": "int",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ErrorState",
+          "ordinal": 6,
+          "data_type": "int",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ErrorProcedure",
+          "ordinal": 7,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": 126,
+          "default": null
+        },
+        {
+          "name": "ErrorLine",
+          "ordinal": 8,
+          "data_type": "int",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ErrorMessage",
+          "ordinal": 9,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 4000,
+          "default": null
+        }
+      ],
+      "primary_key": [
+        "ErrorLogID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 0
+    }
+  },
+  "HumanResources": {
+    "Department": {
+      "columns": [
+        {
+          "name": "DepartmentID",
+          "ordinal": 1,
+          "data_type": "smallint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "GroupName",
+          "ordinal": 3,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 4,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "DepartmentID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 16
+    },
+    "Employee": {
+      "columns": [
+        {
+          "name": "BusinessEntityID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "NationalIDNumber",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 15,
+          "default": null
+        },
+        {
+          "name": "LoginID",
+          "ordinal": 3,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 256,
+          "default": null
+        },
+        {
+          "name": "OrganizationNode",
+          "ordinal": 4,
+          "data_type": "hierarchyid",
+          "is_nullable": "YES",
+          "max_length": 892,
+          "default": null
+        },
+        {
+          "name": "OrganizationLevel",
+          "ordinal": 5,
+          "data_type": "smallint",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "JobTitle",
+          "ordinal": 6,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "BirthDate",
+          "ordinal": 7,
+          "data_type": "date",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "MaritalStatus",
+          "ordinal": 8,
+          "data_type": "nchar",
+          "is_nullable": "NO",
+          "max_length": 1,
+          "default": null
+        },
+        {
+          "name": "Gender",
+          "ordinal": 9,
+          "data_type": "nchar",
+          "is_nullable": "NO",
+          "max_length": 1,
+          "default": null
+        },
+        {
+          "name": "HireDate",
+          "ordinal": 10,
+          "data_type": "date",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "SalariedFlag",
+          "ordinal": 11,
+          "data_type": "bit",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((1))"
+        },
+        {
+          "name": "VacationHours",
+          "ordinal": 12,
+          "data_type": "smallint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0))"
+        },
+        {
+          "name": "SickLeaveHours",
+          "ordinal": 13,
+          "data_type": "smallint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0))"
+        },
+        {
+          "name": "CurrentFlag",
+          "ordinal": 14,
+          "data_type": "bit",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((1))"
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 15,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 16,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "BusinessEntityID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_Employee_Person_BusinessEntityID",
+          "column": "BusinessEntityID",
+          "references": {
+            "schema": "Person",
+            "table": "Person",
+            "column": "BusinessEntityID"
+          }
+        }
+      ],
+      "row_count_estimate": 290
+    },
+    "EmployeeDepartmentHistory": {
+      "columns": [
+        {
+          "name": "BusinessEntityID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "DepartmentID",
+          "ordinal": 2,
+          "data_type": "smallint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ShiftID",
+          "ordinal": 3,
+          "data_type": "tinyint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "StartDate",
+          "ordinal": 4,
+          "data_type": "date",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "EndDate",
+          "ordinal": 5,
+          "data_type": "date",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 6,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "BusinessEntityID",
+        "StartDate",
+        "DepartmentID",
+        "ShiftID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_EmployeeDepartmentHistory_Employee_BusinessEntityID",
+          "column": "BusinessEntityID",
+          "references": {
+            "schema": "HumanResources",
+            "table": "Employee",
+            "column": "BusinessEntityID"
+          }
+        },
+        {
+          "fk_name": "FK_EmployeeDepartmentHistory_Department_DepartmentID",
+          "column": "DepartmentID",
+          "references": {
+            "schema": "HumanResources",
+            "table": "Department",
+            "column": "DepartmentID"
+          }
+        },
+        {
+          "fk_name": "FK_EmployeeDepartmentHistory_Shift_ShiftID",
+          "column": "ShiftID",
+          "references": {
+            "schema": "HumanResources",
+            "table": "Shift",
+            "column": "ShiftID"
+          }
+        }
+      ],
+      "row_count_estimate": 296
+    },
+    "EmployeePayHistory": {
+      "columns": [
+        {
+          "name": "BusinessEntityID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "RateChangeDate",
+          "ordinal": 2,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Rate",
+          "ordinal": 3,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "PayFrequency",
+          "ordinal": 4,
+          "data_type": "tinyint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 5,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "BusinessEntityID",
+        "RateChangeDate"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_EmployeePayHistory_Employee_BusinessEntityID",
+          "column": "BusinessEntityID",
+          "references": {
+            "schema": "HumanResources",
+            "table": "Employee",
+            "column": "BusinessEntityID"
+          }
+        }
+      ],
+      "row_count_estimate": 316
+    },
+    "JobCandidate": {
+      "columns": [
+        {
+          "name": "JobCandidateID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "BusinessEntityID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Resume",
+          "ordinal": 3,
+          "data_type": "xml",
+          "is_nullable": "YES",
+          "max_length": -1,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 4,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "JobCandidateID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_JobCandidate_Employee_BusinessEntityID",
+          "column": "BusinessEntityID",
+          "references": {
+            "schema": "HumanResources",
+            "table": "Employee",
+            "column": "BusinessEntityID"
+          }
+        }
+      ],
+      "row_count_estimate": 13
+    },
+    "Shift": {
+      "columns": [
+        {
+          "name": "ShiftID",
+          "ordinal": 1,
+          "data_type": "tinyint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "StartTime",
+          "ordinal": 3,
+          "data_type": "time",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "EndTime",
+          "ordinal": 4,
+          "data_type": "time",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 5,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ShiftID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 3
+    }
+  },
+  "Person": {
+    "Address": {
+      "columns": [
+        {
+          "name": "AddressID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "AddressLine1",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 60,
+          "default": null
+        },
+        {
+          "name": "AddressLine2",
+          "ordinal": 3,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": 60,
+          "default": null
+        },
+        {
+          "name": "City",
+          "ordinal": 4,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 30,
+          "default": null
+        },
+        {
+          "name": "StateProvinceID",
+          "ordinal": 5,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "PostalCode",
+          "ordinal": 6,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 15,
+          "default": null
+        },
+        {
+          "name": "SpatialLocation",
+          "ordinal": 7,
+          "data_type": "geography",
+          "is_nullable": "YES",
+          "max_length": -1,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 8,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 9,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "AddressID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_Address_StateProvince_StateProvinceID",
+          "column": "StateProvinceID",
+          "references": {
+            "schema": "Person",
+            "table": "StateProvince",
+            "column": "StateProvinceID"
+          }
+        }
+      ],
+      "row_count_estimate": 19614
+    },
+    "AddressType": {
+      "columns": [
+        {
+          "name": "AddressTypeID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 3,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 4,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "AddressTypeID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 6
+    },
+    "BusinessEntity": {
+      "columns": [
+        {
+          "name": "BusinessEntityID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 2,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "BusinessEntityID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 20777
+    },
+    "BusinessEntityAddress": {
+      "columns": [
+        {
+          "name": "BusinessEntityID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "AddressID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "AddressTypeID",
+          "ordinal": 3,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 4,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 5,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "BusinessEntityID",
+        "AddressID",
+        "AddressTypeID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_BusinessEntityAddress_BusinessEntity_BusinessEntityID",
+          "column": "BusinessEntityID",
+          "references": {
+            "schema": "Person",
+            "table": "BusinessEntity",
+            "column": "BusinessEntityID"
+          }
+        },
+        {
+          "fk_name": "FK_BusinessEntityAddress_Address_AddressID",
+          "column": "AddressID",
+          "references": {
+            "schema": "Person",
+            "table": "Address",
+            "column": "AddressID"
+          }
+        },
+        {
+          "fk_name": "FK_BusinessEntityAddress_AddressType_AddressTypeID",
+          "column": "AddressTypeID",
+          "references": {
+            "schema": "Person",
+            "table": "AddressType",
+            "column": "AddressTypeID"
+          }
+        }
+      ],
+      "row_count_estimate": 19614
+    },
+    "BusinessEntityContact": {
+      "columns": [
+        {
+          "name": "BusinessEntityID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "PersonID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ContactTypeID",
+          "ordinal": 3,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 4,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 5,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "BusinessEntityID",
+        "PersonID",
+        "ContactTypeID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_BusinessEntityContact_BusinessEntity_BusinessEntityID",
+          "column": "BusinessEntityID",
+          "references": {
+            "schema": "Person",
+            "table": "BusinessEntity",
+            "column": "BusinessEntityID"
+          }
+        },
+        {
+          "fk_name": "FK_BusinessEntityContact_Person_PersonID",
+          "column": "PersonID",
+          "references": {
+            "schema": "Person",
+            "table": "Person",
+            "column": "BusinessEntityID"
+          }
+        },
+        {
+          "fk_name": "FK_BusinessEntityContact_ContactType_ContactTypeID",
+          "column": "ContactTypeID",
+          "references": {
+            "schema": "Person",
+            "table": "ContactType",
+            "column": "ContactTypeID"
+          }
+        }
+      ],
+      "row_count_estimate": 909
+    },
+    "ContactType": {
+      "columns": [
+        {
+          "name": "ContactTypeID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ContactTypeID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 20
+    },
+    "CountryRegion": {
+      "columns": [
+        {
+          "name": "CountryRegionCode",
+          "ordinal": 1,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 3,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "CountryRegionCode"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 238
+    },
+    "EmailAddress": {
+      "columns": [
+        {
+          "name": "BusinessEntityID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "EmailAddressID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "EmailAddress",
+          "ordinal": 3,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 4,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 5,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "BusinessEntityID",
+        "EmailAddressID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_EmailAddress_Person_BusinessEntityID",
+          "column": "BusinessEntityID",
+          "references": {
+            "schema": "Person",
+            "table": "Person",
+            "column": "BusinessEntityID"
+          }
+        }
+      ],
+      "row_count_estimate": 19972
+    },
+    "Password": {
+      "columns": [
+        {
+          "name": "BusinessEntityID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "PasswordHash",
+          "ordinal": 2,
+          "data_type": "varchar",
+          "is_nullable": "NO",
+          "max_length": 128,
+          "default": null
+        },
+        {
+          "name": "PasswordSalt",
+          "ordinal": 3,
+          "data_type": "varchar",
+          "is_nullable": "NO",
+          "max_length": 10,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 4,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 5,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "BusinessEntityID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_Password_Person_BusinessEntityID",
+          "column": "BusinessEntityID",
+          "references": {
+            "schema": "Person",
+            "table": "Person",
+            "column": "BusinessEntityID"
+          }
+        }
+      ],
+      "row_count_estimate": 19972
+    },
+    "Person": {
+      "columns": [
+        {
+          "name": "BusinessEntityID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "PersonType",
+          "ordinal": 2,
+          "data_type": "nchar",
+          "is_nullable": "NO",
+          "max_length": 2,
+          "default": null
+        },
+        {
+          "name": "NameStyle",
+          "ordinal": 3,
+          "data_type": "bit",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0))"
+        },
+        {
+          "name": "Title",
+          "ordinal": 4,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": 8,
+          "default": null
+        },
+        {
+          "name": "FirstName",
+          "ordinal": 5,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "MiddleName",
+          "ordinal": 6,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "LastName",
+          "ordinal": 7,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "Suffix",
+          "ordinal": 8,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": 10,
+          "default": null
+        },
+        {
+          "name": "EmailPromotion",
+          "ordinal": 9,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0))"
+        },
+        {
+          "name": "AdditionalContactInfo",
+          "ordinal": 10,
+          "data_type": "xml",
+          "is_nullable": "YES",
+          "max_length": -1,
+          "default": null
+        },
+        {
+          "name": "Demographics",
+          "ordinal": 11,
+          "data_type": "xml",
+          "is_nullable": "YES",
+          "max_length": -1,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 12,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 13,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "BusinessEntityID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_Person_BusinessEntity_BusinessEntityID",
+          "column": "BusinessEntityID",
+          "references": {
+            "schema": "Person",
+            "table": "BusinessEntity",
+            "column": "BusinessEntityID"
+          }
+        }
+      ],
+      "row_count_estimate": 19972
+    },
+    "PersonPhone": {
+      "columns": [
+        {
+          "name": "BusinessEntityID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "PhoneNumber",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 25,
+          "default": null
+        },
+        {
+          "name": "PhoneNumberTypeID",
+          "ordinal": 3,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 4,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "BusinessEntityID",
+        "PhoneNumber",
+        "PhoneNumberTypeID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_PersonPhone_Person_BusinessEntityID",
+          "column": "BusinessEntityID",
+          "references": {
+            "schema": "Person",
+            "table": "Person",
+            "column": "BusinessEntityID"
+          }
+        },
+        {
+          "fk_name": "FK_PersonPhone_PhoneNumberType_PhoneNumberTypeID",
+          "column": "PhoneNumberTypeID",
+          "references": {
+            "schema": "Person",
+            "table": "PhoneNumberType",
+            "column": "PhoneNumberTypeID"
+          }
+        }
+      ],
+      "row_count_estimate": 19972
+    },
+    "PhoneNumberType": {
+      "columns": [
+        {
+          "name": "PhoneNumberTypeID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "PhoneNumberTypeID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 3
+    },
+    "StateProvince": {
+      "columns": [
+        {
+          "name": "StateProvinceID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "StateProvinceCode",
+          "ordinal": 2,
+          "data_type": "nchar",
+          "is_nullable": "NO",
+          "max_length": 3,
+          "default": null
+        },
+        {
+          "name": "CountryRegionCode",
+          "ordinal": 3,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 3,
+          "default": null
+        },
+        {
+          "name": "IsOnlyStateProvinceFlag",
+          "ordinal": 4,
+          "data_type": "bit",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((1))"
+        },
+        {
+          "name": "Name",
+          "ordinal": 5,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "TerritoryID",
+          "ordinal": 6,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 7,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 8,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "StateProvinceID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_StateProvince_CountryRegion_CountryRegionCode",
+          "column": "CountryRegionCode",
+          "references": {
+            "schema": "Person",
+            "table": "CountryRegion",
+            "column": "CountryRegionCode"
+          }
+        },
+        {
+          "fk_name": "FK_StateProvince_SalesTerritory_TerritoryID",
+          "column": "TerritoryID",
+          "references": {
+            "schema": "Sales",
+            "table": "SalesTerritory",
+            "column": "TerritoryID"
+          }
+        }
+      ],
+      "row_count_estimate": 181
+    }
+  },
+  "Production": {
+    "BillOfMaterials": {
+      "columns": [
+        {
+          "name": "BillOfMaterialsID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ProductAssemblyID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ComponentID",
+          "ordinal": 3,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "StartDate",
+          "ordinal": 4,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        },
+        {
+          "name": "EndDate",
+          "ordinal": 5,
+          "data_type": "datetime",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "UnitMeasureCode",
+          "ordinal": 6,
+          "data_type": "nchar",
+          "is_nullable": "NO",
+          "max_length": 3,
+          "default": null
+        },
+        {
+          "name": "BOMLevel",
+          "ordinal": 7,
+          "data_type": "smallint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "PerAssemblyQty",
+          "ordinal": 8,
+          "data_type": "decimal",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((1.00))"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 9,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "BillOfMaterialsID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_BillOfMaterials_Product_ProductAssemblyID",
+          "column": "ProductAssemblyID",
+          "references": {
+            "schema": "Production",
+            "table": "Product",
+            "column": "ProductID"
+          }
+        },
+        {
+          "fk_name": "FK_BillOfMaterials_Product_ComponentID",
+          "column": "ComponentID",
+          "references": {
+            "schema": "Production",
+            "table": "Product",
+            "column": "ProductID"
+          }
+        },
+        {
+          "fk_name": "FK_BillOfMaterials_UnitMeasure_UnitMeasureCode",
+          "column": "UnitMeasureCode",
+          "references": {
+            "schema": "Production",
+            "table": "UnitMeasure",
+            "column": "UnitMeasureCode"
+          }
+        }
+      ],
+      "row_count_estimate": 2679
+    },
+    "Culture": {
+      "columns": [
+        {
+          "name": "CultureID",
+          "ordinal": 1,
+          "data_type": "nchar",
+          "is_nullable": "NO",
+          "max_length": 6,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "CultureID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 8
+    },
+    "Document": {
+      "columns": [
+        {
+          "name": "DocumentNode",
+          "ordinal": 1,
+          "data_type": "hierarchyid",
+          "is_nullable": "NO",
+          "max_length": 892,
+          "default": null
+        },
+        {
+          "name": "DocumentLevel",
+          "ordinal": 2,
+          "data_type": "smallint",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Title",
+          "ordinal": 3,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "Owner",
+          "ordinal": 4,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "FolderFlag",
+          "ordinal": 5,
+          "data_type": "bit",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0))"
+        },
+        {
+          "name": "FileName",
+          "ordinal": 6,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 400,
+          "default": null
+        },
+        {
+          "name": "FileExtension",
+          "ordinal": 7,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 8,
+          "default": null
+        },
+        {
+          "name": "Revision",
+          "ordinal": 8,
+          "data_type": "nchar",
+          "is_nullable": "NO",
+          "max_length": 5,
+          "default": null
+        },
+        {
+          "name": "ChangeNumber",
+          "ordinal": 9,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0))"
+        },
+        {
+          "name": "Status",
+          "ordinal": 10,
+          "data_type": "tinyint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "DocumentSummary",
+          "ordinal": 11,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": -1,
+          "default": null
+        },
+        {
+          "name": "Document",
+          "ordinal": 12,
+          "data_type": "varbinary",
+          "is_nullable": "YES",
+          "max_length": -1,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 13,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 14,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "DocumentNode"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_Document_Employee_Owner",
+          "column": "Owner",
+          "references": {
+            "schema": "HumanResources",
+            "table": "Employee",
+            "column": "BusinessEntityID"
+          }
+        }
+      ],
+      "row_count_estimate": 13
+    },
+    "Illustration": {
+      "columns": [
+        {
+          "name": "IllustrationID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Diagram",
+          "ordinal": 2,
+          "data_type": "xml",
+          "is_nullable": "YES",
+          "max_length": -1,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "IllustrationID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 5
+    },
+    "Location": {
+      "columns": [
+        {
+          "name": "LocationID",
+          "ordinal": 1,
+          "data_type": "smallint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "CostRate",
+          "ordinal": 3,
+          "data_type": "smallmoney",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "Availability",
+          "ordinal": 4,
+          "data_type": "decimal",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 5,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "LocationID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 14
+    },
+    "Product": {
+      "columns": [
+        {
+          "name": "ProductID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "ProductNumber",
+          "ordinal": 3,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 25,
+          "default": null
+        },
+        {
+          "name": "MakeFlag",
+          "ordinal": 4,
+          "data_type": "bit",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((1))"
+        },
+        {
+          "name": "FinishedGoodsFlag",
+          "ordinal": 5,
+          "data_type": "bit",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((1))"
+        },
+        {
+          "name": "Color",
+          "ordinal": 6,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": 15,
+          "default": null
+        },
+        {
+          "name": "SafetyStockLevel",
+          "ordinal": 7,
+          "data_type": "smallint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ReorderPoint",
+          "ordinal": 8,
+          "data_type": "smallint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "StandardCost",
+          "ordinal": 9,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ListPrice",
+          "ordinal": 10,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Size",
+          "ordinal": 11,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": 5,
+          "default": null
+        },
+        {
+          "name": "SizeUnitMeasureCode",
+          "ordinal": 12,
+          "data_type": "nchar",
+          "is_nullable": "YES",
+          "max_length": 3,
+          "default": null
+        },
+        {
+          "name": "WeightUnitMeasureCode",
+          "ordinal": 13,
+          "data_type": "nchar",
+          "is_nullable": "YES",
+          "max_length": 3,
+          "default": null
+        },
+        {
+          "name": "Weight",
+          "ordinal": 14,
+          "data_type": "decimal",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "DaysToManufacture",
+          "ordinal": 15,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ProductLine",
+          "ordinal": 16,
+          "data_type": "nchar",
+          "is_nullable": "YES",
+          "max_length": 2,
+          "default": null
+        },
+        {
+          "name": "Class",
+          "ordinal": 17,
+          "data_type": "nchar",
+          "is_nullable": "YES",
+          "max_length": 2,
+          "default": null
+        },
+        {
+          "name": "Style",
+          "ordinal": 18,
+          "data_type": "nchar",
+          "is_nullable": "YES",
+          "max_length": 2,
+          "default": null
+        },
+        {
+          "name": "ProductSubcategoryID",
+          "ordinal": 19,
+          "data_type": "int",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ProductModelID",
+          "ordinal": 20,
+          "data_type": "int",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "SellStartDate",
+          "ordinal": 21,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "SellEndDate",
+          "ordinal": 22,
+          "data_type": "datetime",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "DiscontinuedDate",
+          "ordinal": 23,
+          "data_type": "datetime",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 24,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 25,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ProductID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_Product_UnitMeasure_SizeUnitMeasureCode",
+          "column": "SizeUnitMeasureCode",
+          "references": {
+            "schema": "Production",
+            "table": "UnitMeasure",
+            "column": "UnitMeasureCode"
+          }
+        },
+        {
+          "fk_name": "FK_Product_UnitMeasure_WeightUnitMeasureCode",
+          "column": "WeightUnitMeasureCode",
+          "references": {
+            "schema": "Production",
+            "table": "UnitMeasure",
+            "column": "UnitMeasureCode"
+          }
+        },
+        {
+          "fk_name": "FK_Product_ProductSubcategory_ProductSubcategoryID",
+          "column": "ProductSubcategoryID",
+          "references": {
+            "schema": "Production",
+            "table": "ProductSubcategory",
+            "column": "ProductSubcategoryID"
+          }
+        },
+        {
+          "fk_name": "FK_Product_ProductModel_ProductModelID",
+          "column": "ProductModelID",
+          "references": {
+            "schema": "Production",
+            "table": "ProductModel",
+            "column": "ProductModelID"
+          }
+        }
+      ],
+      "row_count_estimate": 504
+    },
+    "ProductCategory": {
+      "columns": [
+        {
+          "name": "ProductCategoryID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 3,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 4,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ProductCategoryID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 4
+    },
+    "ProductCostHistory": {
+      "columns": [
+        {
+          "name": "ProductID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "StartDate",
+          "ordinal": 2,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "EndDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "StandardCost",
+          "ordinal": 4,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 5,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ProductID",
+        "StartDate"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_ProductCostHistory_Product_ProductID",
+          "column": "ProductID",
+          "references": {
+            "schema": "Production",
+            "table": "Product",
+            "column": "ProductID"
+          }
+        }
+      ],
+      "row_count_estimate": 395
+    },
+    "ProductDescription": {
+      "columns": [
+        {
+          "name": "ProductDescriptionID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Description",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 400,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 3,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 4,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ProductDescriptionID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 762
+    },
+    "ProductDocument": {
+      "columns": [
+        {
+          "name": "ProductID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "DocumentNode",
+          "ordinal": 2,
+          "data_type": "hierarchyid",
+          "is_nullable": "NO",
+          "max_length": 892,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ProductID",
+        "DocumentNode"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_ProductDocument_Product_ProductID",
+          "column": "ProductID",
+          "references": {
+            "schema": "Production",
+            "table": "Product",
+            "column": "ProductID"
+          }
+        },
+        {
+          "fk_name": "FK_ProductDocument_Document_DocumentNode",
+          "column": "DocumentNode",
+          "references": {
+            "schema": "Production",
+            "table": "Document",
+            "column": "DocumentNode"
+          }
+        }
+      ],
+      "row_count_estimate": 32
+    },
+    "ProductInventory": {
+      "columns": [
+        {
+          "name": "ProductID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "LocationID",
+          "ordinal": 2,
+          "data_type": "smallint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Shelf",
+          "ordinal": 3,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 10,
+          "default": null
+        },
+        {
+          "name": "Bin",
+          "ordinal": 4,
+          "data_type": "tinyint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Quantity",
+          "ordinal": 5,
+          "data_type": "smallint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0))"
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 6,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 7,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ProductID",
+        "LocationID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_ProductInventory_Product_ProductID",
+          "column": "ProductID",
+          "references": {
+            "schema": "Production",
+            "table": "Product",
+            "column": "ProductID"
+          }
+        },
+        {
+          "fk_name": "FK_ProductInventory_Location_LocationID",
+          "column": "LocationID",
+          "references": {
+            "schema": "Production",
+            "table": "Location",
+            "column": "LocationID"
+          }
+        }
+      ],
+      "row_count_estimate": 1069
+    },
+    "ProductListPriceHistory": {
+      "columns": [
+        {
+          "name": "ProductID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "StartDate",
+          "ordinal": 2,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "EndDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ListPrice",
+          "ordinal": 4,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 5,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ProductID",
+        "StartDate"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_ProductListPriceHistory_Product_ProductID",
+          "column": "ProductID",
+          "references": {
+            "schema": "Production",
+            "table": "Product",
+            "column": "ProductID"
+          }
+        }
+      ],
+      "row_count_estimate": 395
+    },
+    "ProductModel": {
+      "columns": [
+        {
+          "name": "ProductModelID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "CatalogDescription",
+          "ordinal": 3,
+          "data_type": "xml",
+          "is_nullable": "YES",
+          "max_length": -1,
+          "default": null
+        },
+        {
+          "name": "Instructions",
+          "ordinal": 4,
+          "data_type": "xml",
+          "is_nullable": "YES",
+          "max_length": -1,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 5,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 6,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ProductModelID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 128
+    },
+    "ProductModelIllustration": {
+      "columns": [
+        {
+          "name": "ProductModelID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "IllustrationID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ProductModelID",
+        "IllustrationID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_ProductModelIllustration_ProductModel_ProductModelID",
+          "column": "ProductModelID",
+          "references": {
+            "schema": "Production",
+            "table": "ProductModel",
+            "column": "ProductModelID"
+          }
+        },
+        {
+          "fk_name": "FK_ProductModelIllustration_Illustration_IllustrationID",
+          "column": "IllustrationID",
+          "references": {
+            "schema": "Production",
+            "table": "Illustration",
+            "column": "IllustrationID"
+          }
+        }
+      ],
+      "row_count_estimate": 7
+    },
+    "ProductModelProductDescriptionCulture": {
+      "columns": [
+        {
+          "name": "ProductModelID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ProductDescriptionID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "CultureID",
+          "ordinal": 3,
+          "data_type": "nchar",
+          "is_nullable": "NO",
+          "max_length": 6,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 4,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ProductModelID",
+        "ProductDescriptionID",
+        "CultureID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_ProductModelProductDescriptionCulture_ProductModel_ProductModelID",
+          "column": "ProductModelID",
+          "references": {
+            "schema": "Production",
+            "table": "ProductModel",
+            "column": "ProductModelID"
+          }
+        },
+        {
+          "fk_name": "FK_ProductModelProductDescriptionCulture_ProductDescription_ProductDescriptionID",
+          "column": "ProductDescriptionID",
+          "references": {
+            "schema": "Production",
+            "table": "ProductDescription",
+            "column": "ProductDescriptionID"
+          }
+        },
+        {
+          "fk_name": "FK_ProductModelProductDescriptionCulture_Culture_CultureID",
+          "column": "CultureID",
+          "references": {
+            "schema": "Production",
+            "table": "Culture",
+            "column": "CultureID"
+          }
+        }
+      ],
+      "row_count_estimate": 762
+    },
+    "ProductPhoto": {
+      "columns": [
+        {
+          "name": "ProductPhotoID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ThumbNailPhoto",
+          "ordinal": 2,
+          "data_type": "varbinary",
+          "is_nullable": "YES",
+          "max_length": -1,
+          "default": null
+        },
+        {
+          "name": "ThumbnailPhotoFileName",
+          "ordinal": 3,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "LargePhoto",
+          "ordinal": 4,
+          "data_type": "varbinary",
+          "is_nullable": "YES",
+          "max_length": -1,
+          "default": null
+        },
+        {
+          "name": "LargePhotoFileName",
+          "ordinal": 5,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 6,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ProductPhotoID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 101
+    },
+    "ProductProductPhoto": {
+      "columns": [
+        {
+          "name": "ProductID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ProductPhotoID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Primary",
+          "ordinal": 3,
+          "data_type": "bit",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0))"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 4,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ProductID",
+        "ProductPhotoID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_ProductProductPhoto_Product_ProductID",
+          "column": "ProductID",
+          "references": {
+            "schema": "Production",
+            "table": "Product",
+            "column": "ProductID"
+          }
+        },
+        {
+          "fk_name": "FK_ProductProductPhoto_ProductPhoto_ProductPhotoID",
+          "column": "ProductPhotoID",
+          "references": {
+            "schema": "Production",
+            "table": "ProductPhoto",
+            "column": "ProductPhotoID"
+          }
+        }
+      ],
+      "row_count_estimate": 504
+    },
+    "ProductReview": {
+      "columns": [
+        {
+          "name": "ProductReviewID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ProductID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ReviewerName",
+          "ordinal": 3,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "ReviewDate",
+          "ordinal": 4,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        },
+        {
+          "name": "EmailAddress",
+          "ordinal": 5,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "Rating",
+          "ordinal": 6,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Comments",
+          "ordinal": 7,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": 3850,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 8,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ProductReviewID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_ProductReview_Product_ProductID",
+          "column": "ProductID",
+          "references": {
+            "schema": "Production",
+            "table": "Product",
+            "column": "ProductID"
+          }
+        }
+      ],
+      "row_count_estimate": 4
+    },
+    "ProductSubcategory": {
+      "columns": [
+        {
+          "name": "ProductSubcategoryID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ProductCategoryID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 3,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 4,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 5,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ProductSubcategoryID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_ProductSubcategory_ProductCategory_ProductCategoryID",
+          "column": "ProductCategoryID",
+          "references": {
+            "schema": "Production",
+            "table": "ProductCategory",
+            "column": "ProductCategoryID"
+          }
+        }
+      ],
+      "row_count_estimate": 37
+    },
+    "ScrapReason": {
+      "columns": [
+        {
+          "name": "ScrapReasonID",
+          "ordinal": 1,
+          "data_type": "smallint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ScrapReasonID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 16
+    },
+    "TransactionHistory": {
+      "columns": [
+        {
+          "name": "TransactionID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ProductID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ReferenceOrderID",
+          "ordinal": 3,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ReferenceOrderLineID",
+          "ordinal": 4,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0))"
+        },
+        {
+          "name": "TransactionDate",
+          "ordinal": 5,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        },
+        {
+          "name": "TransactionType",
+          "ordinal": 6,
+          "data_type": "nchar",
+          "is_nullable": "NO",
+          "max_length": 1,
+          "default": null
+        },
+        {
+          "name": "Quantity",
+          "ordinal": 7,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ActualCost",
+          "ordinal": 8,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 9,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "TransactionID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_TransactionHistory_Product_ProductID",
+          "column": "ProductID",
+          "references": {
+            "schema": "Production",
+            "table": "Product",
+            "column": "ProductID"
+          }
+        }
+      ],
+      "row_count_estimate": 113443
+    },
+    "TransactionHistoryArchive": {
+      "columns": [
+        {
+          "name": "TransactionID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ProductID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ReferenceOrderID",
+          "ordinal": 3,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ReferenceOrderLineID",
+          "ordinal": 4,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0))"
+        },
+        {
+          "name": "TransactionDate",
+          "ordinal": 5,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        },
+        {
+          "name": "TransactionType",
+          "ordinal": 6,
+          "data_type": "nchar",
+          "is_nullable": "NO",
+          "max_length": 1,
+          "default": null
+        },
+        {
+          "name": "Quantity",
+          "ordinal": 7,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ActualCost",
+          "ordinal": 8,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 9,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "TransactionID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 89253
+    },
+    "UnitMeasure": {
+      "columns": [
+        {
+          "name": "UnitMeasureCode",
+          "ordinal": 1,
+          "data_type": "nchar",
+          "is_nullable": "NO",
+          "max_length": 3,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "UnitMeasureCode"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 38
+    },
+    "WorkOrder": {
+      "columns": [
+        {
+          "name": "WorkOrderID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ProductID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "OrderQty",
+          "ordinal": 3,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "StockedQty",
+          "ordinal": 4,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ScrappedQty",
+          "ordinal": 5,
+          "data_type": "smallint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "StartDate",
+          "ordinal": 6,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "EndDate",
+          "ordinal": 7,
+          "data_type": "datetime",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "DueDate",
+          "ordinal": 8,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ScrapReasonID",
+          "ordinal": 9,
+          "data_type": "smallint",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 10,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "WorkOrderID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_WorkOrder_Product_ProductID",
+          "column": "ProductID",
+          "references": {
+            "schema": "Production",
+            "table": "Product",
+            "column": "ProductID"
+          }
+        },
+        {
+          "fk_name": "FK_WorkOrder_ScrapReason_ScrapReasonID",
+          "column": "ScrapReasonID",
+          "references": {
+            "schema": "Production",
+            "table": "ScrapReason",
+            "column": "ScrapReasonID"
+          }
+        }
+      ],
+      "row_count_estimate": 72591
+    },
+    "WorkOrderRouting": {
+      "columns": [
+        {
+          "name": "WorkOrderID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ProductID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "OperationSequence",
+          "ordinal": 3,
+          "data_type": "smallint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "LocationID",
+          "ordinal": 4,
+          "data_type": "smallint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ScheduledStartDate",
+          "ordinal": 5,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ScheduledEndDate",
+          "ordinal": 6,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ActualStartDate",
+          "ordinal": 7,
+          "data_type": "datetime",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ActualEndDate",
+          "ordinal": 8,
+          "data_type": "datetime",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ActualResourceHrs",
+          "ordinal": 9,
+          "data_type": "decimal",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "PlannedCost",
+          "ordinal": 10,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ActualCost",
+          "ordinal": 11,
+          "data_type": "money",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 12,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "WorkOrderID",
+        "ProductID",
+        "OperationSequence"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_WorkOrderRouting_WorkOrder_WorkOrderID",
+          "column": "WorkOrderID",
+          "references": {
+            "schema": "Production",
+            "table": "WorkOrder",
+            "column": "WorkOrderID"
+          }
+        },
+        {
+          "fk_name": "FK_WorkOrderRouting_Location_LocationID",
+          "column": "LocationID",
+          "references": {
+            "schema": "Production",
+            "table": "Location",
+            "column": "LocationID"
+          }
+        }
+      ],
+      "row_count_estimate": 67131
+    }
+  },
+  "Purchasing": {
+    "ProductVendor": {
+      "columns": [
+        {
+          "name": "ProductID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "BusinessEntityID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "AverageLeadTime",
+          "ordinal": 3,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "StandardPrice",
+          "ordinal": 4,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "LastReceiptCost",
+          "ordinal": 5,
+          "data_type": "money",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "LastReceiptDate",
+          "ordinal": 6,
+          "data_type": "datetime",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "MinOrderQty",
+          "ordinal": 7,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "MaxOrderQty",
+          "ordinal": 8,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "OnOrderQty",
+          "ordinal": 9,
+          "data_type": "int",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "UnitMeasureCode",
+          "ordinal": 10,
+          "data_type": "nchar",
+          "is_nullable": "NO",
+          "max_length": 3,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 11,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ProductID",
+        "BusinessEntityID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_ProductVendor_Product_ProductID",
+          "column": "ProductID",
+          "references": {
+            "schema": "Production",
+            "table": "Product",
+            "column": "ProductID"
+          }
+        },
+        {
+          "fk_name": "FK_ProductVendor_Vendor_BusinessEntityID",
+          "column": "BusinessEntityID",
+          "references": {
+            "schema": "Purchasing",
+            "table": "Vendor",
+            "column": "BusinessEntityID"
+          }
+        },
+        {
+          "fk_name": "FK_ProductVendor_UnitMeasure_UnitMeasureCode",
+          "column": "UnitMeasureCode",
+          "references": {
+            "schema": "Production",
+            "table": "UnitMeasure",
+            "column": "UnitMeasureCode"
+          }
+        }
+      ],
+      "row_count_estimate": 460
+    },
+    "PurchaseOrderDetail": {
+      "columns": [
+        {
+          "name": "PurchaseOrderID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "PurchaseOrderDetailID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "DueDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "OrderQty",
+          "ordinal": 4,
+          "data_type": "smallint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ProductID",
+          "ordinal": 5,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "UnitPrice",
+          "ordinal": 6,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "LineTotal",
+          "ordinal": 7,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ReceivedQty",
+          "ordinal": 8,
+          "data_type": "decimal",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "RejectedQty",
+          "ordinal": 9,
+          "data_type": "decimal",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "StockedQty",
+          "ordinal": 10,
+          "data_type": "decimal",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 11,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "PurchaseOrderID",
+        "PurchaseOrderDetailID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_PurchaseOrderDetail_PurchaseOrderHeader_PurchaseOrderID",
+          "column": "PurchaseOrderID",
+          "references": {
+            "schema": "Purchasing",
+            "table": "PurchaseOrderHeader",
+            "column": "PurchaseOrderID"
+          }
+        },
+        {
+          "fk_name": "FK_PurchaseOrderDetail_Product_ProductID",
+          "column": "ProductID",
+          "references": {
+            "schema": "Production",
+            "table": "Product",
+            "column": "ProductID"
+          }
+        }
+      ],
+      "row_count_estimate": 8845
+    },
+    "PurchaseOrderHeader": {
+      "columns": [
+        {
+          "name": "PurchaseOrderID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "RevisionNumber",
+          "ordinal": 2,
+          "data_type": "tinyint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0))"
+        },
+        {
+          "name": "Status",
+          "ordinal": 3,
+          "data_type": "tinyint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((1))"
+        },
+        {
+          "name": "EmployeeID",
+          "ordinal": 4,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "VendorID",
+          "ordinal": 5,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ShipMethodID",
+          "ordinal": 6,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "OrderDate",
+          "ordinal": 7,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        },
+        {
+          "name": "ShipDate",
+          "ordinal": 8,
+          "data_type": "datetime",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "SubTotal",
+          "ordinal": 9,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "TaxAmt",
+          "ordinal": 10,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "Freight",
+          "ordinal": 11,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "TotalDue",
+          "ordinal": 12,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 13,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "PurchaseOrderID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_PurchaseOrderHeader_Employee_EmployeeID",
+          "column": "EmployeeID",
+          "references": {
+            "schema": "HumanResources",
+            "table": "Employee",
+            "column": "BusinessEntityID"
+          }
+        },
+        {
+          "fk_name": "FK_PurchaseOrderHeader_Vendor_VendorID",
+          "column": "VendorID",
+          "references": {
+            "schema": "Purchasing",
+            "table": "Vendor",
+            "column": "BusinessEntityID"
+          }
+        },
+        {
+          "fk_name": "FK_PurchaseOrderHeader_ShipMethod_ShipMethodID",
+          "column": "ShipMethodID",
+          "references": {
+            "schema": "Purchasing",
+            "table": "ShipMethod",
+            "column": "ShipMethodID"
+          }
+        }
+      ],
+      "row_count_estimate": 4012
+    },
+    "ShipMethod": {
+      "columns": [
+        {
+          "name": "ShipMethodID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "ShipBase",
+          "ordinal": 3,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "ShipRate",
+          "ordinal": 4,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 5,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 6,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ShipMethodID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 5
+    },
+    "Vendor": {
+      "columns": [
+        {
+          "name": "BusinessEntityID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "AccountNumber",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 15,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 3,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "CreditRating",
+          "ordinal": 4,
+          "data_type": "tinyint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "PreferredVendorStatus",
+          "ordinal": 5,
+          "data_type": "bit",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((1))"
+        },
+        {
+          "name": "ActiveFlag",
+          "ordinal": 6,
+          "data_type": "bit",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((1))"
+        },
+        {
+          "name": "PurchasingWebServiceURL",
+          "ordinal": 7,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": 1024,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 8,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "BusinessEntityID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_Vendor_BusinessEntity_BusinessEntityID",
+          "column": "BusinessEntityID",
+          "references": {
+            "schema": "Person",
+            "table": "BusinessEntity",
+            "column": "BusinessEntityID"
+          }
+        }
+      ],
+      "row_count_estimate": 104
+    }
+  },
+  "Sales": {
+    "CountryRegionCurrency": {
+      "columns": [
+        {
+          "name": "CountryRegionCode",
+          "ordinal": 1,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 3,
+          "default": null
+        },
+        {
+          "name": "CurrencyCode",
+          "ordinal": 2,
+          "data_type": "nchar",
+          "is_nullable": "NO",
+          "max_length": 3,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "CountryRegionCode",
+        "CurrencyCode"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_CountryRegionCurrency_CountryRegion_CountryRegionCode",
+          "column": "CountryRegionCode",
+          "references": {
+            "schema": "Person",
+            "table": "CountryRegion",
+            "column": "CountryRegionCode"
+          }
+        },
+        {
+          "fk_name": "FK_CountryRegionCurrency_Currency_CurrencyCode",
+          "column": "CurrencyCode",
+          "references": {
+            "schema": "Sales",
+            "table": "Currency",
+            "column": "CurrencyCode"
+          }
+        }
+      ],
+      "row_count_estimate": 109
+    },
+    "CreditCard": {
+      "columns": [
+        {
+          "name": "CreditCardID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "CardType",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "CardNumber",
+          "ordinal": 3,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 25,
+          "default": null
+        },
+        {
+          "name": "ExpMonth",
+          "ordinal": 4,
+          "data_type": "tinyint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ExpYear",
+          "ordinal": 5,
+          "data_type": "smallint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 6,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "CreditCardID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 19118
+    },
+    "Currency": {
+      "columns": [
+        {
+          "name": "CurrencyCode",
+          "ordinal": 1,
+          "data_type": "nchar",
+          "is_nullable": "NO",
+          "max_length": 3,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "CurrencyCode"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 105
+    },
+    "CurrencyRate": {
+      "columns": [
+        {
+          "name": "CurrencyRateID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "CurrencyRateDate",
+          "ordinal": 2,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "FromCurrencyCode",
+          "ordinal": 3,
+          "data_type": "nchar",
+          "is_nullable": "NO",
+          "max_length": 3,
+          "default": null
+        },
+        {
+          "name": "ToCurrencyCode",
+          "ordinal": 4,
+          "data_type": "nchar",
+          "is_nullable": "NO",
+          "max_length": 3,
+          "default": null
+        },
+        {
+          "name": "AverageRate",
+          "ordinal": 5,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "EndOfDayRate",
+          "ordinal": 6,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 7,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "CurrencyRateID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_CurrencyRate_Currency_FromCurrencyCode",
+          "column": "FromCurrencyCode",
+          "references": {
+            "schema": "Sales",
+            "table": "Currency",
+            "column": "CurrencyCode"
+          }
+        },
+        {
+          "fk_name": "FK_CurrencyRate_Currency_ToCurrencyCode",
+          "column": "ToCurrencyCode",
+          "references": {
+            "schema": "Sales",
+            "table": "Currency",
+            "column": "CurrencyCode"
+          }
+        }
+      ],
+      "row_count_estimate": 13532
+    },
+    "Customer": {
+      "columns": [
+        {
+          "name": "CustomerID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "PersonID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "StoreID",
+          "ordinal": 3,
+          "data_type": "int",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "TerritoryID",
+          "ordinal": 4,
+          "data_type": "int",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "AccountNumber",
+          "ordinal": 5,
+          "data_type": "varchar",
+          "is_nullable": "NO",
+          "max_length": 10,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 6,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 7,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "CustomerID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_Customer_Person_PersonID",
+          "column": "PersonID",
+          "references": {
+            "schema": "Person",
+            "table": "Person",
+            "column": "BusinessEntityID"
+          }
+        },
+        {
+          "fk_name": "FK_Customer_Store_StoreID",
+          "column": "StoreID",
+          "references": {
+            "schema": "Sales",
+            "table": "Store",
+            "column": "BusinessEntityID"
+          }
+        },
+        {
+          "fk_name": "FK_Customer_SalesTerritory_TerritoryID",
+          "column": "TerritoryID",
+          "references": {
+            "schema": "Sales",
+            "table": "SalesTerritory",
+            "column": "TerritoryID"
+          }
+        }
+      ],
+      "row_count_estimate": 19820
+    },
+    "PersonCreditCard": {
+      "columns": [
+        {
+          "name": "BusinessEntityID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "CreditCardID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "BusinessEntityID",
+        "CreditCardID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_PersonCreditCard_Person_BusinessEntityID",
+          "column": "BusinessEntityID",
+          "references": {
+            "schema": "Person",
+            "table": "Person",
+            "column": "BusinessEntityID"
+          }
+        },
+        {
+          "fk_name": "FK_PersonCreditCard_CreditCard_CreditCardID",
+          "column": "CreditCardID",
+          "references": {
+            "schema": "Sales",
+            "table": "CreditCard",
+            "column": "CreditCardID"
+          }
+        }
+      ],
+      "row_count_estimate": 19118
+    },
+    "SalesOrderDetail": {
+      "columns": [
+        {
+          "name": "SalesOrderID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "SalesOrderDetailID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "CarrierTrackingNumber",
+          "ordinal": 3,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": 25,
+          "default": null
+        },
+        {
+          "name": "OrderQty",
+          "ordinal": 4,
+          "data_type": "smallint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ProductID",
+          "ordinal": 5,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "SpecialOfferID",
+          "ordinal": 6,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "UnitPrice",
+          "ordinal": 7,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "UnitPriceDiscount",
+          "ordinal": 8,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.0))"
+        },
+        {
+          "name": "LineTotal",
+          "ordinal": 9,
+          "data_type": "numeric",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 10,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 11,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "SalesOrderID",
+        "SalesOrderDetailID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_SalesOrderDetail_SalesOrderHeader_SalesOrderID",
+          "column": "SalesOrderID",
+          "references": {
+            "schema": "Sales",
+            "table": "SalesOrderHeader",
+            "column": "SalesOrderID"
+          }
+        },
+        {
+          "fk_name": "FK_SalesOrderDetail_SpecialOfferProduct_SpecialOfferIDProductID",
+          "column": "ProductID",
+          "references": {
+            "schema": "Sales",
+            "table": "SpecialOfferProduct",
+            "column": "ProductID"
+          }
+        },
+        {
+          "fk_name": "FK_SalesOrderDetail_SpecialOfferProduct_SpecialOfferIDProductID",
+          "column": "SpecialOfferID",
+          "references": {
+            "schema": "Sales",
+            "table": "SpecialOfferProduct",
+            "column": "SpecialOfferID"
+          }
+        }
+      ],
+      "row_count_estimate": 121317
+    },
+    "SalesOrderHeader": {
+      "columns": [
+        {
+          "name": "SalesOrderID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "RevisionNumber",
+          "ordinal": 2,
+          "data_type": "tinyint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0))"
+        },
+        {
+          "name": "OrderDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        },
+        {
+          "name": "DueDate",
+          "ordinal": 4,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ShipDate",
+          "ordinal": 5,
+          "data_type": "datetime",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Status",
+          "ordinal": 6,
+          "data_type": "tinyint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((1))"
+        },
+        {
+          "name": "OnlineOrderFlag",
+          "ordinal": 7,
+          "data_type": "bit",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((1))"
+        },
+        {
+          "name": "SalesOrderNumber",
+          "ordinal": 8,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 25,
+          "default": null
+        },
+        {
+          "name": "PurchaseOrderNumber",
+          "ordinal": 9,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": 25,
+          "default": null
+        },
+        {
+          "name": "AccountNumber",
+          "ordinal": 10,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": 15,
+          "default": null
+        },
+        {
+          "name": "CustomerID",
+          "ordinal": 11,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "SalesPersonID",
+          "ordinal": 12,
+          "data_type": "int",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "TerritoryID",
+          "ordinal": 13,
+          "data_type": "int",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "BillToAddressID",
+          "ordinal": 14,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ShipToAddressID",
+          "ordinal": 15,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ShipMethodID",
+          "ordinal": 16,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "CreditCardID",
+          "ordinal": 17,
+          "data_type": "int",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "CreditCardApprovalCode",
+          "ordinal": 18,
+          "data_type": "varchar",
+          "is_nullable": "YES",
+          "max_length": 15,
+          "default": null
+        },
+        {
+          "name": "CurrencyRateID",
+          "ordinal": 19,
+          "data_type": "int",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "SubTotal",
+          "ordinal": 20,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "TaxAmt",
+          "ordinal": 21,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "Freight",
+          "ordinal": 22,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "TotalDue",
+          "ordinal": 23,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Comment",
+          "ordinal": 24,
+          "data_type": "nvarchar",
+          "is_nullable": "YES",
+          "max_length": 128,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 25,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 26,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "SalesOrderID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_SalesOrderHeader_Customer_CustomerID",
+          "column": "CustomerID",
+          "references": {
+            "schema": "Sales",
+            "table": "Customer",
+            "column": "CustomerID"
+          }
+        },
+        {
+          "fk_name": "FK_SalesOrderHeader_SalesPerson_SalesPersonID",
+          "column": "SalesPersonID",
+          "references": {
+            "schema": "Sales",
+            "table": "SalesPerson",
+            "column": "BusinessEntityID"
+          }
+        },
+        {
+          "fk_name": "FK_SalesOrderHeader_SalesTerritory_TerritoryID",
+          "column": "TerritoryID",
+          "references": {
+            "schema": "Sales",
+            "table": "SalesTerritory",
+            "column": "TerritoryID"
+          }
+        },
+        {
+          "fk_name": "FK_SalesOrderHeader_Address_BillToAddressID",
+          "column": "BillToAddressID",
+          "references": {
+            "schema": "Person",
+            "table": "Address",
+            "column": "AddressID"
+          }
+        },
+        {
+          "fk_name": "FK_SalesOrderHeader_Address_ShipToAddressID",
+          "column": "ShipToAddressID",
+          "references": {
+            "schema": "Person",
+            "table": "Address",
+            "column": "AddressID"
+          }
+        },
+        {
+          "fk_name": "FK_SalesOrderHeader_ShipMethod_ShipMethodID",
+          "column": "ShipMethodID",
+          "references": {
+            "schema": "Purchasing",
+            "table": "ShipMethod",
+            "column": "ShipMethodID"
+          }
+        },
+        {
+          "fk_name": "FK_SalesOrderHeader_CreditCard_CreditCardID",
+          "column": "CreditCardID",
+          "references": {
+            "schema": "Sales",
+            "table": "CreditCard",
+            "column": "CreditCardID"
+          }
+        },
+        {
+          "fk_name": "FK_SalesOrderHeader_CurrencyRate_CurrencyRateID",
+          "column": "CurrencyRateID",
+          "references": {
+            "schema": "Sales",
+            "table": "CurrencyRate",
+            "column": "CurrencyRateID"
+          }
+        }
+      ],
+      "row_count_estimate": 31465
+    },
+    "SalesOrderHeaderSalesReason": {
+      "columns": [
+        {
+          "name": "SalesOrderID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "SalesReasonID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "SalesOrderID",
+        "SalesReasonID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_SalesOrderHeaderSalesReason_SalesOrderHeader_SalesOrderID",
+          "column": "SalesOrderID",
+          "references": {
+            "schema": "Sales",
+            "table": "SalesOrderHeader",
+            "column": "SalesOrderID"
+          }
+        },
+        {
+          "fk_name": "FK_SalesOrderHeaderSalesReason_SalesReason_SalesReasonID",
+          "column": "SalesReasonID",
+          "references": {
+            "schema": "Sales",
+            "table": "SalesReason",
+            "column": "SalesReasonID"
+          }
+        }
+      ],
+      "row_count_estimate": 27647
+    },
+    "SalesPerson": {
+      "columns": [
+        {
+          "name": "BusinessEntityID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "TerritoryID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "SalesQuota",
+          "ordinal": 3,
+          "data_type": "money",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Bonus",
+          "ordinal": 4,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "CommissionPct",
+          "ordinal": 5,
+          "data_type": "smallmoney",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "SalesYTD",
+          "ordinal": 6,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "SalesLastYear",
+          "ordinal": 7,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 8,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 9,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "BusinessEntityID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_SalesPerson_Employee_BusinessEntityID",
+          "column": "BusinessEntityID",
+          "references": {
+            "schema": "HumanResources",
+            "table": "Employee",
+            "column": "BusinessEntityID"
+          }
+        },
+        {
+          "fk_name": "FK_SalesPerson_SalesTerritory_TerritoryID",
+          "column": "TerritoryID",
+          "references": {
+            "schema": "Sales",
+            "table": "SalesTerritory",
+            "column": "TerritoryID"
+          }
+        }
+      ],
+      "row_count_estimate": 17
+    },
+    "SalesPersonQuotaHistory": {
+      "columns": [
+        {
+          "name": "BusinessEntityID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "QuotaDate",
+          "ordinal": 2,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "SalesQuota",
+          "ordinal": 3,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 4,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 5,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "BusinessEntityID",
+        "QuotaDate"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_SalesPersonQuotaHistory_SalesPerson_BusinessEntityID",
+          "column": "BusinessEntityID",
+          "references": {
+            "schema": "Sales",
+            "table": "SalesPerson",
+            "column": "BusinessEntityID"
+          }
+        }
+      ],
+      "row_count_estimate": 163
+    },
+    "SalesReason": {
+      "columns": [
+        {
+          "name": "SalesReasonID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "ReasonType",
+          "ordinal": 3,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 4,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "SalesReasonID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 10
+    },
+    "SalesTaxRate": {
+      "columns": [
+        {
+          "name": "SalesTaxRateID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "StateProvinceID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "TaxType",
+          "ordinal": 3,
+          "data_type": "tinyint",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "TaxRate",
+          "ordinal": 4,
+          "data_type": "smallmoney",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "Name",
+          "ordinal": 5,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 6,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 7,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "SalesTaxRateID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_SalesTaxRate_StateProvince_StateProvinceID",
+          "column": "StateProvinceID",
+          "references": {
+            "schema": "Person",
+            "table": "StateProvince",
+            "column": "StateProvinceID"
+          }
+        }
+      ],
+      "row_count_estimate": 29
+    },
+    "SalesTerritory": {
+      "columns": [
+        {
+          "name": "TerritoryID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "CountryRegionCode",
+          "ordinal": 3,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 3,
+          "default": null
+        },
+        {
+          "name": "Group",
+          "ordinal": 4,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "SalesYTD",
+          "ordinal": 5,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "SalesLastYear",
+          "ordinal": 6,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "CostYTD",
+          "ordinal": 7,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "CostLastYear",
+          "ordinal": 8,
+          "data_type": "money",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 9,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 10,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "TerritoryID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_SalesTerritory_CountryRegion_CountryRegionCode",
+          "column": "CountryRegionCode",
+          "references": {
+            "schema": "Person",
+            "table": "CountryRegion",
+            "column": "CountryRegionCode"
+          }
+        }
+      ],
+      "row_count_estimate": 10
+    },
+    "SalesTerritoryHistory": {
+      "columns": [
+        {
+          "name": "BusinessEntityID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "TerritoryID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "StartDate",
+          "ordinal": 3,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "EndDate",
+          "ordinal": 4,
+          "data_type": "datetime",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 5,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 6,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "BusinessEntityID",
+        "StartDate",
+        "TerritoryID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_SalesTerritoryHistory_SalesPerson_BusinessEntityID",
+          "column": "BusinessEntityID",
+          "references": {
+            "schema": "Sales",
+            "table": "SalesPerson",
+            "column": "BusinessEntityID"
+          }
+        },
+        {
+          "fk_name": "FK_SalesTerritoryHistory_SalesTerritory_TerritoryID",
+          "column": "TerritoryID",
+          "references": {
+            "schema": "Sales",
+            "table": "SalesTerritory",
+            "column": "TerritoryID"
+          }
+        }
+      ],
+      "row_count_estimate": 17
+    },
+    "ShoppingCartItem": {
+      "columns": [
+        {
+          "name": "ShoppingCartItemID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ShoppingCartID",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "Quantity",
+          "ordinal": 3,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((1))"
+        },
+        {
+          "name": "ProductID",
+          "ordinal": 4,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "DateCreated",
+          "ordinal": 5,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 6,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "ShoppingCartItemID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_ShoppingCartItem_Product_ProductID",
+          "column": "ProductID",
+          "references": {
+            "schema": "Production",
+            "table": "Product",
+            "column": "ProductID"
+          }
+        }
+      ],
+      "row_count_estimate": 3
+    },
+    "SpecialOffer": {
+      "columns": [
+        {
+          "name": "SpecialOfferID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Description",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 255,
+          "default": null
+        },
+        {
+          "name": "DiscountPct",
+          "ordinal": 3,
+          "data_type": "smallmoney",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0.00))"
+        },
+        {
+          "name": "Type",
+          "ordinal": 4,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "Category",
+          "ordinal": 5,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "StartDate",
+          "ordinal": 6,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "EndDate",
+          "ordinal": 7,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "MinQty",
+          "ordinal": 8,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "((0))"
+        },
+        {
+          "name": "MaxQty",
+          "ordinal": 9,
+          "data_type": "int",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 10,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 11,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "SpecialOfferID"
+      ],
+      "foreign_keys": [],
+      "row_count_estimate": 16
+    },
+    "SpecialOfferProduct": {
+      "columns": [
+        {
+          "name": "SpecialOfferID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "ProductID",
+          "ordinal": 2,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 3,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 4,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "SpecialOfferID",
+        "ProductID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_SpecialOfferProduct_SpecialOffer_SpecialOfferID",
+          "column": "SpecialOfferID",
+          "references": {
+            "schema": "Sales",
+            "table": "SpecialOffer",
+            "column": "SpecialOfferID"
+          }
+        },
+        {
+          "fk_name": "FK_SpecialOfferProduct_Product_ProductID",
+          "column": "ProductID",
+          "references": {
+            "schema": "Production",
+            "table": "Product",
+            "column": "ProductID"
+          }
+        }
+      ],
+      "row_count_estimate": 538
+    },
+    "Store": {
+      "columns": [
+        {
+          "name": "BusinessEntityID",
+          "ordinal": 1,
+          "data_type": "int",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Name",
+          "ordinal": 2,
+          "data_type": "nvarchar",
+          "is_nullable": "NO",
+          "max_length": 50,
+          "default": null
+        },
+        {
+          "name": "SalesPersonID",
+          "ordinal": 3,
+          "data_type": "int",
+          "is_nullable": "YES",
+          "max_length": null,
+          "default": null
+        },
+        {
+          "name": "Demographics",
+          "ordinal": 4,
+          "data_type": "xml",
+          "is_nullable": "YES",
+          "max_length": -1,
+          "default": null
+        },
+        {
+          "name": "rowguid",
+          "ordinal": 5,
+          "data_type": "uniqueidentifier",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(newid())"
+        },
+        {
+          "name": "ModifiedDate",
+          "ordinal": 6,
+          "data_type": "datetime",
+          "is_nullable": "NO",
+          "max_length": null,
+          "default": "(getdate())"
+        }
+      ],
+      "primary_key": [
+        "BusinessEntityID"
+      ],
+      "foreign_keys": [
+        {
+          "fk_name": "FK_Store_BusinessEntity_BusinessEntityID",
+          "column": "BusinessEntityID",
+          "references": {
+            "schema": "Person",
+            "table": "BusinessEntity",
+            "column": "BusinessEntityID"
+          }
+        },
+        {
+          "fk_name": "FK_Store_SalesPerson_SalesPersonID",
+          "column": "SalesPersonID",
+          "references": {
+            "schema": "Sales",
+            "table": "SalesPerson",
+            "column": "BusinessEntityID"
+          }
+        }
+      ],
+      "row_count_estimate": 701
+    }
+  }
+}
