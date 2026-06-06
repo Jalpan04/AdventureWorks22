@@ -1,5 +1,7 @@
 # AdventureWorks22 Semantic Classifier & Cognitive Mapper
 
+![GitHub top language](https://img.shields.io/github/languages/top/Jalpan04/AdventureWorks22) ![GitHub repo size](https://img.shields.io/github/repo-size/Jalpan04/AdventureWorks22) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A machine learning pipeline for extracting database schema structures and training a semantic entity classifier on SQL Server AdventureWorks databases. It builds a structured "cognitive map" of database schemas, tables, relationships, and datatypes, then uses machine learning to semantically classify columns and tables.
 
 ## Features
